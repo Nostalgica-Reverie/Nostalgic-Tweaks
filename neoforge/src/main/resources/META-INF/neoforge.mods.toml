@@ -16,7 +16,7 @@ Discord: ${mod_discord}
 '''
 credits = "${mod_credits}"
 displayURL = "${mod_curse}"
-logoFile = "assets/nostalgic_tweaks/nt_logo.png"
+iconFile = "assets/nostalgic_tweaks/nt_logo.png"
 displayTest = "NONE"
 
 [[mixins]]
